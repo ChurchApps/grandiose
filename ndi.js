@@ -29,7 +29,7 @@ import tmp from "tmp"
     console.log("++ ad-hoc assembling NDK SDK distribution subset from original sources")
     if (os.platform() === "win32") {
         /*  download innoextract utility  */
-        const url1 = "https://constexpr.org/innoextract/files/innoextract-1.9-windows.zip"
+        const url1 = "https://github.com/dscharrer/innoextract/releases/download/1.9/innoextract-1.9-windows.zip"
         console.log("-- downloading innoextract utility")
         const data1 = await got.get(url1, { responseType: "buffer" })
         const file1 = tmp.tmpNameSync()
